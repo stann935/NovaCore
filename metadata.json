@@ -1,0 +1,6 @@
+{
+  "name": "The Inner Sanctuary",
+  "description": "An interactive psychological guide and secure private journal celebrating the four hidden strengths of feeling different.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
